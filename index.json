@@ -12,7 +12,7 @@
       "channels": { "latest": "1.0.0" },
       "versions": {
         "1.0.0": {
-          "url": "https://USERNAME.github.io/valenced-plugins/local.custom-decorations@1.0.0.zip",
+          "url": "https://wouldcall.github.io/valenced-plugins/local.custom-decorations@1.0.0.zip",
           "sha256": "f540c4c337c60b5c96b0fe30b912c01c43bdd26c96afa6ec743b069c580ba981",
           "size": 22187,
           "dependencies": {
